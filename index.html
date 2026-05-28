@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="form-image">
+            <img src="assets/img/undraw_shopping_re_3wst.svg" alt="Cadastro">
+        </div>
+
+        <div class="form">
+
+            <form id="registerForm">
+
+                <div class="form-header">
+                    <h1>Cadastre-se</h1>
+
+                    <button type="button" class="login-btn">
+                        Entrar
+                    </button>
+                </div>
+
+                <div class="input-group">
+
+                    <div class="input-box">
+                        <label for="firstname">Primeiro Nome</label>
+                        <input id="firstname" name="firstname" type="text" placeholder="Digite seu primeiro nome">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="lastname">Sobrenome</label>
+                        <input id="lastname" name="lastname" type="text" placeholder="Digite seu sobrenome">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" placeholder="Digite seu e-mail">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="number">Celular</label>
+                        <input id="number" name="number" type="tel" placeholder="(88) 99999-9999" maxlength="15">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="password">Senha</label>
+                        <input id="password" name="password" type="password" placeholder="Digite sua senha">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="confirmPassword">Confirme sua Senha</label>
+                        <input id="confirmPassword" name="confirmPassword" type="password"
+                            placeholder="Digite novamente">
+                    </div>
+
+                </div>
+
+                <div class="gender-inputs">
+
+                    <div class="gender-title">
+                        <h6>Gênero</h6>
+                    </div>
+
+                    <div class="gender-group">
+
+                        <label class="gender-input">
+                            <input type="radio" name="gender" value="feminino">
+                            Feminino
+                        </label>
+
+                        <label class="gender-input">
+                            <input type="radio" name="gender" value="masculino">
+                            Masculino
+                        </label>
+
+                        <label class="gender-input">
+                            <input type="radio" name="gender" value="outros">
+                            Outros
+                        </label>
+
+                        <label class="gender-input">
+                            <input type="radio" name="gender" value="nao-informar">
+                            Prefiro não dizer
+                        </label>
+
+                    </div>
+                </div>
+
+                <div class="continue-button">
+                    <button type="submit">
+                        Continuar
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="/assets/js/registerForm.js" defer></script>
+</body>
+
+</html>
